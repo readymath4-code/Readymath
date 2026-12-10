@@ -1,0 +1,6 @@
+{
+  "name": "Matematika Maktabi",
+  "description": "1–11-sinflar uchun matematikadan mavzu tushunchalari, testlar, masalalar va aqlli yordamchi platformasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
